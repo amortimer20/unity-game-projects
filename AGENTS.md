@@ -22,8 +22,11 @@ model for students.
   to every new project automatically. Before committing, check that
   `Packages/manifest.json` does not list it — every tagged commit is a zip a
   student downloads.
-- **No Asset Store items, no AI-generated assets.** Everything committed is
-  CC0, with its license file alongside. The one exception is Unity's TMP
+- **No Asset Store items. Art is CC0 or made by the instructor with PixelLab**
+  (AI pixel art, allowed since 2026-11-28; PixelLab's terms let the creator use and
+  share it for any purpose, so no license file is needed beside it). Everything else
+  committed is CC0, with its license file alongside. Check every generated sprite
+  frame by frame before committing it. The one exception is Unity's TMP
   Essential Resources (`Assets/TextMesh Pro/`, LiberationSans under the OFL),
   kept on purpose; see the README's *Assets* section.
 - **`Library/`, `Temp/`, `Obj/`, `Logs/`, `UserSettings/` and build output
