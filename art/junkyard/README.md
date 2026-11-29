@@ -3,8 +3,6 @@
 Source art for the Junkyard rebuild. Not yet in any lesson tag. Made with PixelLab
 on a paid plan; originals are in the instructor's PixelLab account, tagged `junkyard`.
 
-License: see `pixellab-license.txt`.
-
 Import at **Pixels Per Unit 26** (a crate's width), Filter Mode Point, Compression None.
 
 | File | Use |
