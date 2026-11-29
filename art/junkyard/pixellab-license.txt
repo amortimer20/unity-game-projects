@@ -1,0 +1,8 @@
+Junkyard art (art/junkyard/)
+
+Made by the course instructor with PixelLab (pixellab.ai), 2026-11-29.
+Under PixelLab's Terms of Service, section 3.3, the creator owns this
+content and may use, modify and distribute it for any purpose, except
+for training other AI models without PixelLab's permission.
+
+Students: you may use, change and share these sprites in your own games.
