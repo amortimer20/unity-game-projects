@@ -22,6 +22,18 @@ then 1 unit wide, as the Kenney ships were, so every tuned number stays.
 | `asteroid.png`, `space-mine.png` | Extra hazards |
 | `explosion-sheet-70x68x12.png` | 12 frames, 4 columns × 3 rows, 14 fps, plays once; `explosion-preview.gif` |
 
+**Obstacles for 1.20's scrolling level** (children of the `Level` object):
+
+| File | Use |
+|---|---|
+| `wall-steel/purple/hazard/energy.png` | 32 × 32 wall blocks; edges filled so neighbors sit flush on a 1-unit grid |
+| `hull-block-large.png` | 64 × 64 (2 × 2 units) hull section |
+| `girder-horizontal.png`, `girder-vertical.png` | Girders that fill their 32 px length, so they chain end to end |
+| `laser-gate-post.png`, `laser-gate-beam.png` | Two posts with the beam between; the 32 × 8 beam repeats sideways, Draw Mode Tiled |
+| `turret.png`, `turret-large.png` | Stationary turrets, barrels down |
+| `asteroid-small-gray/brown.png`, `asteroid-large-gray/brown.png`, `asteroid-cluster.png`, `asteroid-crystal.png` | Asteroids |
+| `mine-spiked.png`, `cargo-container.png`, `debris.png`, `station-chunk.png`, `wreck.png` | Other hazards and set dressing |
+
 `make-space.cjs` regenerates the nebulas and star layers (Node, `sharp`):
 `node make-space.cjs <outdir> 576 640`.
 
