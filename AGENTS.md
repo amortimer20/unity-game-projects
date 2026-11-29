@@ -28,6 +28,16 @@ model for students.
   kept on purpose; see the README's *Assets* section.
 - **`Library/`, `Temp/`, `Obj/`, `Logs/`, `UserSettings/` and build output
   are gitignored on purpose**, so tag zips stay small, clean projects.
+- **Leave editor churn uncommitted.** ProjectSettings, URP settings, the TMP
+  LiberationSans and Kenney Pixel SDF font assets, and
+  `*/ProjectSettings/Packages/` change whenever the build target switches.
+  They are deliberately not committed; commit only the files your step
+  actually changed.
+- **Fresh clone:** enable the hook (`git config core.hooksPath .githooks`),
+  then add `"com.unity.pipeline": "1.0.1"` as the last dependency in each
+  project's `Packages/manifest.json` and run
+  `git update-index --skip-worktree <project>/Packages/manifest.json`, so the
+  CLI works and the line never shows in `git status`.
 
 ## Relationship to the site repo
 
