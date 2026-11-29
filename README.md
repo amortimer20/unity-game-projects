@@ -65,9 +65,12 @@ practice.
 
 ## Assets
 
-Everything committed here is **CC0**, because these projects are distributed to students
-as zips and that is redistribution. Kenney packs carry their `license.txt` alongside the
-art they came from. Nothing comes from the Asset Store or an AI generator.
+Junkyard's sprites were made by the course instructor with **PixelLab**, an AI pixel-art
+tool. PixelLab's terms give the creator ownership and the right to use, change and share
+the results for any purpose, so students may use them in their own games. Everything else
+committed here is **CC0**, because these projects are distributed to students as zips and
+that is redistribution; Kenney packs carry their `license.txt` alongside the files they
+came from. Nothing comes from the Asset Store.
 
 **One exception, kept on purpose (2026-11-27):** `Assets/TextMesh Pro/` is Unity's own
 TMP Essential Resources, which every project imports before its first text appears. It
