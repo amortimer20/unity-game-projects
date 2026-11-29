@@ -208,6 +208,7 @@ MonoBehaviour:
   ballPrefab: {fileID: 934190870023506153, guid: 255355ddb491bf6408ff6bd5fd084814, type: 3}
   launchPower: 15
   ballMass: 3
+  ballsLeft: 3
 --- !u!4 &212595423
 Transform:
   m_ObjectHideFlags: 0
