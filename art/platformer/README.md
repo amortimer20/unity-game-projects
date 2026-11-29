@@ -19,7 +19,7 @@ student picks:
 | `-idle-4f.png`, `-run-6f.png` | Lesson Idle and Run strips, 64 × 64 frames, facing right (flip for left) |
 | `-jump.png`, `-fall.png` | Lesson Jump and Fall poses |
 | `-hurt-4f.png` | Hurt recoil |
-| `-doublejump-6f.png`, `-dash-6f.png` | Showcase double jump (a flip) and dash |
+| `-doublejump-4f.png`, `-dash-6f.png` | Showcase double jump (a tucked hop) and dash |
 
 | File | Use |
 |---|---|
