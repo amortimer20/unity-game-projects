@@ -9,10 +9,12 @@ Import at **Pixels Per Unit 32**, Filter Mode Point, Compression None. Tiles are
 and every tuned number match the Pixel Adventure build (16 px tiles at 16 PPU); the
 art simply has twice the detail.
 
-**Two heroes to choose from.** Both have the same strips, frame size and frame
-counts, so every step is identical whichever one a student picks:
+**Three heroes to choose from: the Little Knight, the Astronaut, and Eddie the Eagle**
+(St. Edward's mascot as an original character, in green and gold). All three have the
+same strips, frame size and frame counts, so every step is identical whichever one a
+student picks:
 
-| File (`hero-knight-*` or `hero-astronaut-*`) | Use |
+| File (`hero-knight-*`, `hero-astronaut-*` or `hero-eddie-*`) | Use |
 |---|---|
 | `-idle-4f.png`, `-run-6f.png` | Lesson Idle and Run strips, 64 × 64 frames, facing right (flip for left) |
 | `-jump.png`, `-fall.png` | Lesson Jump and Fall poses |
