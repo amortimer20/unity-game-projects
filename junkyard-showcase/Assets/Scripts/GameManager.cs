@@ -9,7 +9,7 @@ public class GameManager : MonoBehaviour
     public static GameManager instance;
     public int score = 0;
     public int targetScore = 16;
-    public float timeLeft = 30f;
+    public float timeLeft = 40f;
     public float timeToTitle = 4f;
     public bool gameOver = false;
     public bool won = false;

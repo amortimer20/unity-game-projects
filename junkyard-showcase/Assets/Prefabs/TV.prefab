@@ -165,5 +165,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.0769231, y: 1.1153846}
+  m_Size: {x: 1.0569232, y: 1.0953846}
   m_EdgeRadius: 0
