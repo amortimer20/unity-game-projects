@@ -788,7 +788,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Topple every crate. 5 balls. 40 seconds. Hit the red barrels!
+  m_text: Topple every crate!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5d4cec91afc5674458ba79e6d8d0a951, type: 2}
   m_sharedMaterial: {fileID: 5134050901486096244, guid: 5d4cec91afc5674458ba79e6d8d0a951, type: 2}
