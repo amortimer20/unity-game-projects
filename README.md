@@ -19,8 +19,16 @@ to Unity on 2026-11-25.
 | `junkyard/` | Physics demolition sandbox | 1.2–1.11 |
 | `shooter/` | Vertical space shooter | 1.12–1.19 |
 | `platformer/` | Run, jump, shoot | 2.1–2.16 |
+| `junkyard-showcase/` | Junkyard's playable demo | none: `junkyard/1-11` plus DLCs |
 
-All three are built and tagged for every activity.
+All three games are built and tagged for every activity.
+
+**Showcase projects are the demos on the site's Play pages**, not lesson steps, and
+have no tags. `junkyard-showcase/` is the 1.11 project plus four DLCs (Explosive
+Barrels, Crates That Break Apart, Slow Motion on Impact with screen shake, and a
+Scoreboard HUD) and a hand-built level on the noon stage. Its `Crate` and
+`GameManager` differ from 1.11: a crate also scores when smashed, the target is every
+crate in the level, and running out of balls ends the round.
 
 ## Tags are the point
 
